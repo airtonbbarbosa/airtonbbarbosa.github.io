@@ -137,7 +137,7 @@
 
         border: 2px solid black;
         border-radius: 50%;
-        background: #f7e7bd;
+        background: #ffffff;
         z-index: 1;
     }
 
@@ -151,7 +151,7 @@
         width: calc(100% + var(--timeline-gap));
         height: 2px;
 
-        background: #a89569;
+        background: #000000;
     }
 
     /* Título e período */
